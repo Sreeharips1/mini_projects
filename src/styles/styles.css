@@ -1,0 +1,224 @@
+.header {
+  color: rgba(107, 79, 17, 0.897);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.container {
+  height: 360px;
+  width: 300px;
+  margin: auto;
+  padding: 18px;
+  border: 2px solid rgba(0, 0, 0, 0.795);
+  border-radius: 8px;
+}
+
+.display {
+  height: 50px;
+  background-color: burlywood;
+  padding: 8px;
+  font-size: 18px;
+  border-radius: 4px;
+  margin-bottom: 18px;
+}
+
+/* .button-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.btn {
+  height: 50px;
+  background-color: beige;
+  cursor: pointer;
+  font-size: 16px;
+  border: none;
+}
+
+.btn:hover {
+  background-color: rgba(245, 245, 220, 0.493);
+}
+
+.mainbox {
+  width: 50%;
+  height: auto;
+  margin: 0 auto;
+  padding: 10px;
+  border: 0.5px solid black;
+
+  border-radius: 15px;
+
+  margin-top: 50px;
+}
+
+.formbox {
+  width: 80%;
+  height: 50px;
+  background-color: blanchedalmond;
+  border: none;
+  margin: 0 auto;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 30px;
+}
+
+.inputname {
+  display: flex;
+  justify-content: center;
+  width: 50%;
+  height: auto;
+  padding: 8px;
+  border: none;
+  gap: 5px;
+  border-radius: 30px;
+  background-color: rgb(252, 252, 252);
+}
+.circle {
+  border: 2px solid rgb(250, 214, 114);
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  background-color: chocolate;
+  margin-top: 6px;
+}
+
+input {
+  width: 80%;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid black;
+  border-radius: 36px;
+  color: crimson;
+  caret-color: firebrick;
+}
+
+.ratebox {
+  width: 20%;
+}
+
+.input:hover {
+  border-color: #000;
+}
+.input::placeholder {
+  color: #9ca3af;
+  font-size: 5px;
+} */
+
+.addbtn {
+  background-color: rgba(133, 133, 213, 0.311);
+  border-radius: 30px;
+}
+.addbtn:hover {
+  background-color: rgb(38, 38, 235);
+}
+
+ul {
+  list-style: none;
+  gap: 30px;
+  margin: 0 auto;
+  width: 50%;
+}
+
+li {
+  display: flex;
+}
+
+.hidden {
+  display: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  margin-bottom: 8px;
+}
+
+li span {
+  width: 200px;
+}
+
+.dell {
+  background-color: rgb(175, 162, 162);
+  border-radius: 30px;
+  font-weight: 300;
+}
+.dell:hover {
+  background-color: rgb(239, 18, 18);
+  font-weight: 800;
+}
+
+.Moodcontainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.textcenter {
+  text-transform: uppercase;
+  color: rgb(255, 51, 0);
+}
+
+.box-container {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  width: 300px;
+  padding: 10px 30px;
+  border: 1px solid #ccc;
+  gap: 10px;
+}
+
+.logbtn {
+  background-color: rgb(56, 202, 56);
+  border-radius: 15px;
+  color: #fff;
+  height: 40px;
+  border: none;
+}
+
+.card {
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.input2 {
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.historybox {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  width: 300px;
+  gap: 10px;
+}
+.historycontainer {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+
+  background-color: #eaeaea;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.historycontainer strong {
+  min-width: 70px; /* adjust based on longest mood */
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.historycontainer span {
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
